@@ -133,11 +133,16 @@ The margin is another transparent area, this time around the border, padding, an
 
 **To clarify, the % unit refers to a percentage of the space allotted to the content box.**
 
-## CSS properties
+## CSS properties  
+
+
 
 We can specify the height and width of elements
-e.x: `height: length;`
-     `width: length;`
+e.x:
+```css
+ height: length;
+ width: length;
+```
 We can specify the margin and padding of elements in a few ways.
 Depending on how many separate length values we list, the browser will give each of the four sides of an element a margin or padding.
 Padding is specified the same way as margin, except we type padding instead of margin.
