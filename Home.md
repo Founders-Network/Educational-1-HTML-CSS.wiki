@@ -96,7 +96,7 @@ The type of "numbering" can be specified by the type attribute
 `type="A"` and `type="a"` mean capital and lowercase letters.
 `type="I"` and `type="i"` mean capital and lowercase roman numerals.
 
-### Containers:
+## Containers:
 
 We need containers in HTML otherwise content could only flow from top to bottom. 
 
@@ -117,7 +117,7 @@ The `<section>` tag specifies a section of a webpage that contains content with 
 ```html
 <div>HTML elements.</div>
 ````
-#### Other containers:
+### Other containers:
 `<article>`
 
 `<aside>`
