@@ -272,8 +272,8 @@ e.x: ``` html <!DOCTYPE html>
 
 ## Walter White html/CSS Resume Example:
 
-<! DOCTYPE html>  //file header that tells the browser this is and HTML 5 document
-<html></html> //It's a great idea to close your tags as soon as you type them! The entire webpage is described between these.
+```html <! DOCTYPE html> ``` file header that tells the browser this is and HTML 5 document
+```html <html></html ``` It's a great idea to close your tags as soon as you type them! The entire webpage is described between these.
 add the attribute lang = "en-US"
 <head></head> //Information about the document goes in here ex. <meta charset = "UTF - 8" >
 <title></title> this tag specifies the webpage's title and is required (our first example of a nested element, title is the child of head, every child element has only one parent element, but a parent element can have multiple child elements)
