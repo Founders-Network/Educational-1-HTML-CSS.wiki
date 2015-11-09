@@ -173,14 +173,14 @@ We can specify the margin and padding of elements in a few ways.
 Depending on how many separate length values we list, the browser will give each of the four sides of an element a margin or padding.
 Padding is specified the same way as margin, except we type padding instead of margin.
 
-e.x:    ```margin: allFourSides;
-           margin: 10px;
-           margin: top&bottom right&left;
-           margin: 10px 12px;
-           margin: top right&left bottom;
-           margin: 10px 12px 15px
-           margin: top right bottom left;
-           margin: 5px 10px  12px   8px```
+e.x:     ```margin: allFourSides;
+            margin: 10px;
+            margin: top&bottom right&left;
+            margin: 10px 12px;
+            margin: top right&left bottom;
+            margin: 10px 12px 15px
+            margin: top right bottom left;
+            margin: 5px 10px  12px   8px```
 
 We can specify the border of elements with a short-hand, or as separate properties.**However,Border-radius must be specified separately.**
 short-hand e.x: `border: border-width border-style border-color;`
@@ -209,26 +209,34 @@ We can also specify the color, alignment of text, and text-decoration of text in
 e.x: 	`color: color;`
 	`text-align: left|right|center|justify;`
 	`text-decoration: none|underline|overline|line-through;`
-We can also specify the background-color of elements.
+### We can also specify the background-color of elements:
+
 e.x: 	background-color: color;
 
-Display property:
-display: inline|block|inline-block;
-inline elements have fixed heights and widths, and can be placed next to each other.
-block elements have default heigh and width which can be changed, and cannot be placed next to each other.
-inline-block elements have default height and width which can be changed, and can be placed next to each other. 
+### Display property:
+
+`display: inline|block|inline-block;`
+
+* inline elements - have fixed heights and widths, and can be placed next to each other.
+* block elements -  have default heigh and width which can be changed, and cannot be placed next to each other.
+* inline-block -  elements have default height and width which can be changed, and can be placed next to each other. 
+
+## Overflow:
 If the height or width of an element is less than what would be required to hold all of the content within it, the extra content, called overflow, can be handled in a few ways.
-overflow: visible|hidden|scroll|auto;
-visible: overflow is not clipped
-hidden:	overflow is clipped
-scroll/auto: overflow is clipped but the user can scroll to see the rest of the content.
-Inline CSS:
+* overflow: visible|hidden|scroll|auto;
+* visible: overflow is not clipped
+* hidden:	overflow is clipped
+* scroll/auto: overflow is clipped but the user can scroll to see the rest of the content.
+
+### Inline CSS:
 CSS can be integrated with HTML in a few ways, one is inline CSS.
 In inline CSS, we list the properties in the style attribute of the element we want to style. We don't have to select an element or use curly braces, but we still separate properties by semicolons. 
-e.x: <tag style=“property:value; property:value”> 
-		   My styled content
-		 </tag>
-Internal CSS:
+e.x: `<tag style=“property:value; property:value”> `
+		   `My styled content`
+		 `</tag>`
+
+### Internal CSS:
+
 In internal CSS, we place the CSS in the head element in a special <style>tag.
 
 e.x: ```html <!DOCTYPE html>
@@ -244,9 +252,10 @@ e.x: ```html <!DOCTYPE html>
      . . .
      </html>```
 
-External CSS:
+### External CSS:
+
 The last way that we can integral CSS with html is external CSS. In external CSS, we place the CSS in a separate document, and link the webpage to this document. This is the predominant form of CSS we will use as it keeps the html code much cleaner and more readable. 
-e.x: <!DOCTYPE html>
+e.x: ``` html <!DOCTYPE html>
 		 <html>
 		 <head>
 			 <link rel=“stylesheet” href=“style.css”>
@@ -259,8 +268,9 @@ e.x: <!DOCTYPE html>
 		element {
 				property: value;
 				property: value
-			}
+			}```
 
+## Walter White html/CSS Resume Example:
 
 <! DOCTYPE html>  //file header that tells the browser this is and HTML 5 document
 <html></html> //It's a great idea to close your tags as soon as you type them! The entire webpage is described between these.
