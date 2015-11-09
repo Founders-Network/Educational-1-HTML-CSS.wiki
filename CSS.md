@@ -262,7 +262,8 @@ e.x:
 
 In internal CSS, we place the CSS in the head element in a special `<style>` tag.
 
-e.x: ```html 
+e.x: 
+```html 
            <!DOCTYPE html>
 		 <html>
 		 <head>
@@ -273,9 +274,9 @@ e.x: ```html
 			}
 		 </style>
 		 </head>
-     . . .
-     </html>
-     ```
+                . . .
+                </html>
+```
 
 ### External CSS:
 
