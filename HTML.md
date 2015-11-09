@@ -156,7 +156,21 @@ This tag specifies the webpage's title and is required (our first example of a n
 
  the visible content will go here
 
+### Sample finished product:  
 
+```html
+<! DOCTYPE html>
+<html lang = "en-US">
+    <head>
+        <meta charset = "UTF -8">
+            <title>
+                My First Webpage
+            </title>
+    </head>
+        <body>
+        </body>
+</html>
+```
 
 
 Now we have a basic ability to describe content in an HTML document, but we how do we make it look pretty? 
