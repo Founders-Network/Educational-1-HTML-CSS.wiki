@@ -128,7 +128,7 @@ The `<section>` tag specifies a section of a webpage that contains content with 
 
 `<section>`
 
-## Initial HTMl Setup:
+## Initial HTML Setup:
 
 `<! DOCTYPE html>` This file header that tells the browser this is and HTML 5 document and needs be at start.  
 
@@ -143,7 +143,7 @@ add the attribute lang = "en-US"
 ```  
 Information about the document goes in here example:
 ```html
-<meta charset = "UTF - 8" >
+<meta charset="UTF-8">
 ```
 ```html
 <title></title>
