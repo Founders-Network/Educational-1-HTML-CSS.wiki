@@ -237,7 +237,7 @@ e.x: `<tag style=“property:value; property:value”> `
 
 ### Internal CSS:
 
-In internal CSS, we place the CSS in the head element in a special <style>tag.
+In internal CSS, we place the CSS in the head element in a special `<style>`tag.
 
 e.x: ```html <!DOCTYPE html>
 		 <html>
