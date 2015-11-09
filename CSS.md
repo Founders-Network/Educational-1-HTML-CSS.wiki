@@ -241,7 +241,7 @@ display: inline|block|inline-block;
 If the height or width of an element is less than what would be required to hold all of the content within it, the extra content, called overflow, can be handled in a few ways.
 * overflow: visible|hidden|scroll|auto;
 * visible: overflow is not clipped
-* hidden:	overflow is clipped
+* hidden: overflow is clipped
 * scroll/auto: overflow is clipped but the user can scroll to see the rest of the content.
 
 ### Inline CSS:
