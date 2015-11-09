@@ -274,7 +274,8 @@ e.x: ```html
 		 </style>
 		 </head>
      . . .
-     </html>```
+     </html>
+     ```
 
 ### External CSS:
 
