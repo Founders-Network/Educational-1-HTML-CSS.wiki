@@ -131,7 +131,9 @@ The `<section>` tag specifies a section of a webpage that contains content with 
 ## Initial HTML Setup:
 
 ```html 
-<!DOCTYPE html>``` This file header that tells the browser this is and HTML 5 document and needs be at start.  
+<!DOCTYPE html>
+```
+This file header that tells the browser this is and HTML 5 document and needs be at start.  
 
 ```html
 <html></html>
