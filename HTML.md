@@ -158,8 +158,9 @@ This tag specifies the webpage's title and is required (our first example of a n
 
 ### Sample finished product:  
 
+
+`<! DOCTYPE html>`
 ```html
-<! DOCTYPE html>
 <html lang = "en-US">
     <head>
         <meta charset = "UTF -8">
