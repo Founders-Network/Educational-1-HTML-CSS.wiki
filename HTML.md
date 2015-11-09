@@ -160,7 +160,7 @@ This tag specifies the webpage's title and is required (our first example of a n
 
 
 ```html
-<! DOCTYPE html>
+<!DOCTYPE html>
 <html lang = "en-US">
     <head>
         <meta charset = "UTF -8">
