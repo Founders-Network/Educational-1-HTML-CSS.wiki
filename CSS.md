@@ -293,7 +293,7 @@ e.x:
 ```
 	
 
-		In style.css:  
+		In the style.css file:  
 
 ```css		
 element {
