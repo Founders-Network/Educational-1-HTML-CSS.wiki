@@ -152,55 +152,65 @@ _There are more than the 3 units described here, in html, and it’s worth explo
 
 ## CSS Box Model:
 
+![CSS Box Model Diagram](https://www.washington.edu/accesscomputing/webd2/student/unit3/images/boxmodel.gif)
 
 inner box = Content —>padding ->Border -> Margin
 The content is where are of our text and images go.
 The padding is a transparent area around the content.
 The border surrounds the padding and content.
 The margin is another transparent area, this time around the border, padding, and content.
-To clarify, the % unit refers to a percentage of the space allotted to content box.
+**To clarify, the % unit refers to a percentage of the space allotted to content box.**
 e.x: Content -> Padding -> Margin -> Element
-		 background-color: white; -> padding: 1em; -> border: 0.1em solid blue; ->margin: 1em; -> element
-there are many different combinations of colors and border sizes that can be used. As well, the content itself can be another element, that is a box within a box. 
-CSS properties:
+     background-color: white; -> padding: 1em; -> border: 0.1em solid blue; ->margin: 1em; -> element
+_there are many different combinations of colors and border sizes that can be used. As well, the content itself can be another element, that is a box within a box. _
+
+### CSS properties:
+
 We can specify the height and width of elements
-e.x: height: length;
-		 width: length;
+e.x: `height: length;`
+     `width: length;`
 We can specify the margin and padding of elements in a few ways.
 Depending on how many separate length values we list, the browser will give each of the four sides of an element a margin or padding.
 Padding is specified the same way as margin, except we type padding instead of margin.
-e.x:  margin: allFourSides;
-			margin: 10px;
-		  margin: top&bottom right&left;
-			margin: 10px 12px
-		  margin: top right&left bottom;
-		  margin: 10px 12px 15px
-		  margin: top right bottom left;
-			margin: 5px 10px  12px   8px
-We can specify the border of elements with a short-hand, or as separate properties.However,Border-radius must be specified separately.
-short-hand e.x: border: border-width border-style border-color;
-separately e.x: border-width: length;
-							 border-style: style;
-							 border-color: color;
-border radius e.x: border-radius: length;
-CSS Font:
+e.x:  `margin: allFourSides;`
+      `margin: 10px;`
+      `margin: top&bottom right&left;`
+      `margin: 10px 12px`
+      `margin: top right&left bottom;`
+      `margin: 10px 12px 15px`
+      `margin: top right bottom left;`
+      `margin: 5px 10px  12px   8px`
+
+We can specify the border of elements with a short-hand, or as separate properties.**However,Border-radius must be specified separately.**
+short-hand e.x: `border: border-width border-style border-color;`
+separately e.x: `border-width: length;`
+		` border-style: style;`
+		 `border-color: color;`
+
+border radius e.x: `border-radius: length;`
+
+### CSS Font:
+
 We can specify the font of text in an element with a short-hand, or as separate properties.
 Font weight, if given by a number goes from 100 to 900, in increments of 100 (E.g. 200, 400, 700, not 230 or 352 etc..).
 Font family can contain a list of fonts, in a fallback system: if the browser can't find the font it tries the next in the list.
-short-hand e.x: font: font-style font-variant font-weight font-size/line-height font-family;
+
+short-hand e.x: `font: font-style font-variant font-weight font-size/line-height font-family;`
 separate e.x:
-font-style: normal|italic|oblique;
-font-varient: normal|small-caps;
-font-weight: normal|bold|100-900; note: 400 is normal and 700 is bold
-font-size: length;
-line-height: length;
-font-family: list-of-fonts;
+`font-style: normal|italic|oblique;`
+`font-varient: normal|small-caps;`
+`font-weight: normal|bold|100-900; note: 400 is normal and 700 is bold`
+`font-size: length;`
+`line-height: length;`
+`font-family: list-of-fonts;`
+
 We can also specify the color, alignment of text, and text-decoration of text in an element.
-e.x: 	color: color;
-			text-align: left|right|center|justify;
-			text-decoration: none|underline|overline|line-through;
+e.x: 	`color: color;`
+	`text-align: left|right|center|justify;`
+	`text-decoration: none|underline|overline|line-through;`
 We can also specify the background-color of elements.
 e.x: 	background-color: color;
+
 Display property:
 display: inline|block|inline-block;
 inline elements have fixed heights and widths, and can be placed next to each other.
@@ -219,7 +229,8 @@ e.x: <tag style=“property:value; property:value”>
 		 </tag>
 Internal CSS:
 In internal CSS, we place the CSS in the head element in a special <style>tag.
-e.x: <!DOCTYPE html>
+
+e.x: ```html <!DOCTYPE html>
 		 <html>
 		 <head>
 		 <style>
@@ -230,7 +241,8 @@ e.x: <!DOCTYPE html>
 		 </style>
 		 </head>
      . . .
-     </html>
+     </html>```
+
 External CSS:
 The last way that we can integral CSS with html is external CSS. In external CSS, we place the CSS in a separate document, and link the webpage to this document. This is the predominant form of CSS we will use as it keeps the html code much cleaner and more readable. 
 e.x: <!DOCTYPE html>
