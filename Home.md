@@ -102,43 +102,57 @@ element {
 	property: value
 }
 The CSS selector is what we use to select HTML elements for styling by CSS, as is the element part of the structure described above.
+
 To select every element in the webpage set the element element to * 
 To select every <p> element in the webpage set the element to p
 Setting the element to #myid will select the element with id=“myid”.
 Setting element to .myclass will select every element with class=“myclass”
 Setting element to h1.myclass will select every <h1> element with class=“myclass”.
-Link selectors:
+
+### Link selectors:
+
 We can select any <a> elements in 4 different states:
 a:link - selects all unvisited links
 a:hover - selects links when the user mouses over
 a:active - selects links when they are clicked
 a:visited - selects all the visited links
+
 Properties are what we us to describe styles with CSS.
 They are the part of the structure inside the curly brackets, i.e.
-{
+`html{
 property:value;
 property:value
-}
-CSS Units:
+}`
+
+### CSS Units:
+
 When it comes to specifying styles that have to do with sizing or positioning, we need some units to represent distances on any screen.
-In CSS px is a unit, an absolute length(approximately 1/96th of an inch), which is not necessarily exactly 1 pixel on your scree. However it is adjusted so that it is constant no matter what resolution screen you are viewing it on, and it can use decimals. 
-Font size can also be inherited from the body of the html, which is a standard 16px in most browsers. If an element inherits this font-size, then 1em will equal 16px. 
-em is relative to the font size of the element
-e.x: element { height: 1.5em } - will make the element 50% larger than the font size of the element.
-		 element { font-size: 1.5em }  - the font size of the element will be 50% larger than the font-size inherited by the element. 
-		 element1 {font-size: 1.5em }  - element1 inherits its font size from html. Since the html default font size is 16px, this translates to 1.5em x 16px = 24px.
-		 element2 { font-size: 0.5em }
+
+In CSS **px** is a unit, an absolute length(approximately 1/96th of an inch), which is not necessarily exactly 1 pixel on your scree. However it is adjusted so that it is constant no matter what resolution screen you are viewing it on, and it can use decimals. 
+
+Font size can also be inherited from the body of the html, which is a standard 16px in most browsers. If an element inherits this font-size, then **1em will equal 16px.** 
+_em is relative to the font size of the element_
+
+e.x: `element { height: 1.5em }` - will make the element 50% larger than the font size of the element.
+		 `element { font-size: 1.5em `}  - the font size of the element will be 50% larger than the font-size inherited by the element. 
+		` element1 {font-size: 1.5em }`  - element1 inherits its font size from html. Since the html default font size is 16px, this translates to 1.5em x 16px = 24px.
+		 `element2 { font-size: 0.5em }`
 element2 inherits its font-size from element1, since element 1 has a font size of 24px, element2 will have a font size of 0.5em x 24px = 12px.
-Why use em?
+
+### Why use em?
 It is a common thing to do, especially when it comes to responsive design, such as making a website “mobile friendly,” and accessibility. If em is used throughout the website, then every element is related through front size. If we want to then scale everything or a portion of our website, we need only to change the font size of one element to make that change. 
 If px is used, then they do not share this relationship, so we must change every element individually to scale the website. 
-CSS units: %
+
+### CSS units: %
 the percent symbol represents a percentage of the space allotted to elements in a given container. 
-e.x: element1 { height: 1em }
-		 element2 { height: 80% }
+e.x: `element1 { height: 1em }`
+		` element2 { height: 80% }`
 here element2 is nested inside element1, so it will have a height of 80% x 16px = 12.8px
-There are more than the 3 units described here, in html, and it’s worth exploring them online. 
-CSS Box Model
+_There are more than the 3 units described here, in html, and it’s worth exploring them online._ 
+
+## CSS Box Model:
+
+
 inner box = Content —>padding ->Border -> Margin
 The content is where are of our text and images go.
 The padding is a transparent area around the content.
