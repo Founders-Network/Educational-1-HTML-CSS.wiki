@@ -267,12 +267,10 @@ e.x: ```html
 		 <html>
 		 <head>
 		 <style>
-                    ```css
 			element {
 				property: value;
 				property: value
 			}
-                     ```
 		 </style>
 		 </head>
      . . .
@@ -282,67 +280,25 @@ e.x: ```html
 
 
 The last way that we can integral CSS with html is external CSS. In external CSS, we place the CSS in a separate document, and link the webpage to this document. This is the predominant form of CSS we will use as it keeps the html code much cleaner and more readable. 
-e.x: ``` html <!DOCTYPE html>
+e.x: 
+``` html 
+<!DOCTYPE html>
 		 <html>
 		 <head>
 			 <link rel=“stylesheet” href=“style.css”>
 		 		 </style>
 		 </head>
-     . . .
-     </html>
-		
-		In style.css:
-		element {
-				property: value;
-				property: value
-			}```
+                . . .
+                </html>
+```
+	
 
-## Walter White html/CSS Resume Example:
+		In style.css:  
 
-```html <! DOCTYPE html> ``` file header that tells the browser this is and HTML 5 document
-```html <html></html ``` It's a great idea to close your tags as soon as you type them! The entire webpage is described between these.
-add the attribute lang = "en-US"
-<head></head> //Information about the document goes in here ex. <meta charset = "UTF - 8" >
-<title></title> this tag specifies the webpage's title and is required (our first example of a nested element, title is the child of head, every child element has only one parent element, but a parent element can have multiple child elements)
-<body></body> the visible content will go here
-Finished Product:
-<! DOCTYPE html>
-<html lang = "en-US">
-    <head>
-        <meta charset = "UTF -8">
-            <title>
-                My First Webpage
-            </title>
-    </head>
-        <body>
-        </body>
-</html>
+```css		
+element {
+	    property: value;
+	    property: value
+	}
+```
 
-Writing the HTML for our resume
-1. Set up the document
-2. <title> My Resume </title>
-3. <aside></aside> - this will be our sidebar later on
-4. <section></section> - this is where all our information/work history etc. will go 
-5. Create a new folder beside resume.html called image (the exact name isn’t important) and put the walter.jpg in there.
-6. In the aside: 
-	a. <img src = “img/walter.jpg”>
-	b. <h1> Walter White </h1>
-	c. <p>
-			3828 Piermont Dr <br>				//indentation not required
-			Albuquerque, New Mexico 87112
-		</p>
-	d. <p>(505) 117-8987</p>
-	e. <p><a href=“mailto: hiesenberg@example.com”>heisenberg@example.com</a></p>
-		 - this is a special link that will open your default mail client where you can email the address after the mailto part of the link
-	f. <p><a href=“http://www.breakingbad.com/“>My Website</a></p>
-	g. <h2>Bio</h2> - sub-heading
-	h. <p> From mild-mannered school teacher and family man to ruthless criminal mastermind.</p>
-7. In this section:
-	a. <hr>We haven’t seen this yet, it’s just a horizontal rule: a line drawn across the page
-	b. <h1>Education</h1>
-	c. <h2>California Institute of Technology</h2>
-	d. <hr>
-	e. <p> 1976 - 1980 </p>
-	f. Unordered list with “Major in Chemistry” and “Graduation with distinction”
-	repeat this for the other information.
-Adding the CSS
