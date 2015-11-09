@@ -159,7 +159,6 @@ This tag specifies the webpage's title and is required (our first example of a n
 
 
 
-
 Now we have a basic ability to describe content in an HTML document, but we how do we make it look pretty? 
 
-This is were CSS comes in.
+This is were CSS comes in...
