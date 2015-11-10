@@ -152,15 +152,19 @@ The margin is another transparent area, this time around the border, padding, an
 We can specify the height and width of elements
 e.x:
 ```css
+ { 
  height: length;
- width: length;
+ width: length
+ }
 ```
 We can specify the margin and padding of elements in a few ways.
 Depending on how many separate length values we list, the browser will give each of the four sides of an element a margin or padding.
 Padding is specified the same way as margin, except we type padding instead of margin.
 
 
-e.x:     ```css
+e.x:     
+          ```css
+
             margin: allFourSides;
             margin: 10px;
             margin: top&bottom right&left;
