@@ -264,16 +264,16 @@ In internal CSS, we place the CSS in the head element in a special `<style>` tag
 
 e.x: 
 ```html 
-     <!DOCTYPE html>
+      <!DOCTYPE html>
 		 <html>
 		 <head>
 		 <style>
 			element {
 				property: value;
 				property: value
-			}
-		 </style>
-		 </head>
+			        }
+		</style>
+		</head>
                 . . .
                 </html>
 ```
