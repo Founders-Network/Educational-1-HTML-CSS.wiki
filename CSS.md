@@ -264,18 +264,18 @@ In internal CSS, we place the CSS in the head element in a special `<style>` tag
 
 e.x: 
 ```html 
-      <!DOCTYPE html>
-		 <html>
-		 <head>
-		 <style>
-			element {
-				property: value;
-				property: value
-			        }
-		</style>
-		</head>
-                . . .
-                </html>
+    <!DOCTYPE html>
+		   <html>
+		   <head>
+		   <style>
+			  element {
+				 property: value;
+				 property: value
+			         }
+		   </style>
+		   </head>
+                   . . .
+                   </html>
 ```
 
 ### External CSS:
@@ -295,7 +295,7 @@ e.x:
 ```
 	
 
-		In the style.css file:  
+In the style.css file:  
 
 ```css		
 element {
