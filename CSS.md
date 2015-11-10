@@ -92,15 +92,25 @@ _**em** is relative to the font size of the element_
 
 e.x: 
 
-`element { height: 1.5em }` - will make the element 50% larger than the font size of the element.
+```css
+element { height: 1.5em }
+``` 
+- will make the element 50% larger than the font size of the element.
 
-`element { font-size: 1.5em `}  - the font size of the element will be 50% larger than the font-size inherited by the element. 
+```css
+element { font-size: 1.5em `}
+```
+  - the font size of the element will be 50% larger than the font-size inherited by the element. 
 
 ### Scenario
 
-`element1 {font-size: 1.5em }`  - element1 inherits its font size from html. Since the html default font size is 16px, this translates to 1.5em x 16px = 24px.
+```css
+element1 {font-size: 1.5em }```
+  - element1 inherits its font size from html. Since the html default font size is 16px, this translates to 1.5em x 16px = 24px.
 
-`element2 { font-size: 0.5em }`
+```css
+element2 { font-size: 0.5em }
+```
 
 element2 inherits its font-size from element1, since element 1 has a font size of 24px, element2 will have a font size of 0.5em x 24px = 12px.
 
