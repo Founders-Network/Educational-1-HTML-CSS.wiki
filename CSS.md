@@ -162,30 +162,32 @@ Depending on how many separate length values we list, the browser will give each
 Padding is specified the same way as margin, except we type padding instead of margin.
 
 
-e.x:     
-          ```css
+e.x:  
 
-            margin: allFourSides;
-            margin: 10px;
-            margin: top&bottom right&left;
-            margin: 10px 12px;
-            margin: top right&left bottom;
-            margin: 10px 12px 15px
-            margin: top right bottom left;
-            margin: 5px 10px  12px   8px
-         ```
+```css
+margin: allFourSides;
+margin: 10px;
+margin: top&bottom right&left;
+margin: 10px 12px;
+margin: top right&left bottom;
+margin: 10px 12px 15px
+margin: top right bottom left;
+margin: 5px 10px  12px   8px
+```
 
 We can specify the border of elements with a short-hand, or as separate properties.**However,Border-radius must be specified separately.**  
 
 
-short-hand e.x: ```css
-                 border: border-width border-style border-color;
-                ```
+short-hand e.x: 
+```css
+border: border-width border-style border-color;
+```  
 separately e.x: 
 ```css
 border-width: length;
 border-style: style;
-border-color: color;```
+border-color: color;
+```
 
 
 border radius e.x: 
