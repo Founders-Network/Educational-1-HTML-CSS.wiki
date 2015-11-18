@@ -98,21 +98,22 @@ element { height: 1.5em }
 - will make the element 50% larger than the font size of the element.
 
 ```css
-element { font-size: 1.5em `}
+element { font-size: 1.5em }
 ```
   - the font size of the element will be 50% larger than the font-size inherited by the element. 
 
 ### Scenario
 
 ```css
-element1 {font-size: 1.5em }```
-  - element1 inherits its font size from html. Since the html default font size is 16px, this translates to 1.5em x 16px = 24px.
+element1 {font-size: 1.5em }
+```
+* element1 inherits its font size from html. Since the html default font size is 16px, this translates to 1.5em x 16px = 24px.
 
 ```css
 element2 { font-size: 0.5em }
 ```
 
-element2 inherits its font-size from element1, since element 1 has a font size of 24px, element2 will have a font size of 0.5em x 24px = 12px.
+* element2 inherits its font-size from element1, since element 1 has a font size of 24px, element2 will have a font size of 0.5em x 24px = 12px.
 
 ### Why use em?
 
@@ -151,11 +152,9 @@ The margin is another transparent area, this time around the border, padding, an
 
 We can specify the height and width of elements
 e.x:
-```css
- { 
- height: length;
- width: length
- }
+```
+height: length;
+width: length;
 ```
 We can specify the margin and padding of elements in a few ways.
 Depending on how many separate length values we list, the browser will give each of the four sides of an element a margin or padding.
@@ -164,7 +163,7 @@ Padding is specified the same way as margin, except we type padding instead of m
 
 e.x:  
 
-```css
+```
 margin: allFourSides;
 margin: 10px;
 margin: top&bottom right&left;
@@ -179,11 +178,11 @@ We can specify the border of elements with a short-hand, or as separate properti
 
 
 short-hand e.x: 
-```css
+```
 border: border-width border-style border-color;
 ```  
 separately e.x: 
-```css
+```
 border-width: length;
 border-style: style;
 border-color: color;
@@ -191,7 +190,7 @@ border-color: color;
 
 
 border radius e.x: 
-```css
+```
 border-radius: length;
 ```
 
@@ -207,11 +206,11 @@ Font family can contain a list of fonts, in a fallback system: if the browser ca
 
 
 short-hand e.x:
-```css
+```
 font: font-style font-variant font-weight font-size/line-height font-family;
 ```
 separate e.x:
-```css
+```
 font-style: normal|italic|oblique;
 font-varient: normal|small-caps;
 font-weight: normal|bold|100-900; note: 400 is normal and 700 is bold
@@ -223,7 +222,7 @@ font-family: list-of-fonts;
 
 We can also specify the color, alignment of text, and text-decoration of text in an element.
 e.x: 	
-```css
+```
 color: color;
 text-align: left|right|center|justify;
 text-decoration: none|underline|overline|line-through;
@@ -234,7 +233,7 @@ text-decoration: none|underline|overline|line-through;
 
 e.x: 	
 
-```css
+```
 background-color: color;
 ```
 
@@ -242,7 +241,7 @@ background-color: color;
 ### Display property:
 
 
-```css
+```
 display: inline|block|inline-block;
 ```
 
@@ -266,10 +265,10 @@ If the height or width of an element is less than what would be required to hold
 CSS can be integrated with HTML in a few ways, one is inline CSS.  
 In inline CSS, we list the properties in the style attribute of the element we want to style. We don't have to select an element or use curly braces, but we still separate properties by semicolons. 
 e.x: 
-```css
-      <tag style=“property:value; property:value”> 
-          My styled content`
-      </tag>
+```html
+<tag style="property:value; property:value"> 
+  My styled content`
+</tag>
 ```
 
 
@@ -280,18 +279,18 @@ In internal CSS, we place the CSS in the head element in a special `<style>` tag
 
 e.x: 
 ```html 
-    <!DOCTYPE html>
-		   <html>
-		   <head>
-		   <style>
-			  element {
-				 property: value;
-				 property: value
-			         }
-		   </style>
-		   </head>
-                   . . .
-                   </html>
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    element {
+      property: value;
+      property: value
+    }
+  </style>
+</head>
+. . .
+</html>
 ```
 
 ### External CSS:
@@ -301,13 +300,12 @@ The last way that we can integral CSS with html is external CSS. In external CSS
 e.x: 
 ``` html 
 <!DOCTYPE html>
-		 <html>
-		 <head>
-			 <link rel=“stylesheet” href=“style.css”>
-		 		 </style>
-		 </head>
-                . . .
-                </html>
+<html>
+<head>
+  <link rel=“stylesheet” href=“style.css”>
+</head>
+. . .
+</html>
 ```
 	
 
@@ -315,8 +313,8 @@ In the style.css file:
 
 ```css		
 element {
-	    property: value;
-	    property: value
-	}
+  property: value;
+  property: value
+}
 ```
 
